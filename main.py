@@ -133,6 +133,8 @@ def kruskal_indexed(n, m, us, vs, ws):
 
 def solve(data):
     """Exact MST total weight for one graph, or -1 if disconnected."""
+    if not data.strip():
+        return -1
     nums = parse(data)
     n, m = nums[0], nums[1]
     if n == 1:
@@ -153,7 +155,7 @@ def main():
         names = [name for name in os.listdir("/input")
                  if name.endswith(".in")]
     if names:
-        name = names[0]
+        name = sorted(names)[0]
         with open(os.path.join("/input", name), "rb") as handle:
             data = handle.read()
         answer = solve(data)

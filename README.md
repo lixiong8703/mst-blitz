@@ -41,7 +41,8 @@ python3 -P -s main.py   # reads /input/<id>.in, writes /output/<id>.out
 
 - The 7 public examples match the kit references byte for byte,
   including the practice graph (17,600 vertices, 50,600 edges).
-- A self-built suite replicating the eight hidden shapes (dense,
+- A self-built suite mirroring the eight hidden shapes at the same
+  scale (dense,
   many equal weights, long chain, star, disconnected by one vertex,
   loops and repeated edges, zeros and giants, disconnected at maximum
   vertices) plus small-graph brute-force and Prim-oracle cross-checks
